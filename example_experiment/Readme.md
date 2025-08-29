@@ -13,7 +13,7 @@ It includes a complete experiment structure, logging system, and an example scen
 
 ---
 
-## Instalation guide Unity
+## Installation guide Unity
 
 ### 1. Download and Install Unity Hub
 
@@ -80,62 +80,6 @@ This section explains how to set up your Meta Quest 2 headset with the Link conn
 6. Set and confirm your boundary as **Stationary** (or Roomscale if needed).
 
 Once connected and OpenXR is set as the default runtime, your Unity VR applications can run on the Meta Quest 2 via Link.
-
----
-
-### Clone the Git Repository
-
-Follow these steps to download the Unity VR Experiment Template project to your computer using Git:
-
-#### 1. Choose or Create a Folder for Your Project
-
-1. Open **File Explorer** and go to a location where you want to store the project (e.g., `C:\UnityProjects`).
-2. If needed, create a new folder (e.g., `UnityProjects`) and open it.
-
-#### 2. Open Command Prompt in the Folder
-
-1. Click on the **address bar** at the top of File Explorer (where the folder path is displayed).
-2. Type `cmd` and press **Enter**. This will open the Command Prompt in the current directory.
-
-#### 3. Clone the Repository
-
-In the Command Prompt, enter the following commands:
-
-```bash
-git clone https://git.rwth-aachen.de/SCL/utils/unity_vr_experiment_template.git
-cd unity_vr_experiment_template
-git checkout Karina-template-scene
-```
-
-Now navigate inside your project folder by using: 
-
-```bash
-cd path\to\your\UnityProjects\unity_vr_experiment_template
-```
-
-#### 4. Common Git Commands
-
-Once you're inside the project folder, here are some useful Git commands for version control:
-
-| Command                       | Description                                         |
-|------------------------------|-----------------------------------------------------|
-| `git pull`                   | Get the latest changes from the remote repository  |
-| `git fetch`                  | Check for updates without merging them             |
-| `git add .`                  | Stage all modified and new files for commit        |
-| `git commit -m "Your message"` | Commit the staged changes with a message         |
-| `git push`                   | Push your commits to the remote repository         |
-| `git status`                 | Show which files have been changed and staged      |
-| `git log`                    | View the commit history                            |
-| `git help`                   | Show general Git help                              |
-| `git help <command>`         | Show help for a specific command (e.g., `git help commit`) |
-
-> **Note:** To use these Git commands, you must have [Git](https://git-scm.com/downloads) installed on your system.
-
-
-#### 5. Open the Project in Unity
-
-- Launch Unity Hub → **Add project from disk** → select cloned folder  
-- Open with Unity Editor **2022.3.62f1** 
 
 --- 
 ## Creating an Experiment Structure
