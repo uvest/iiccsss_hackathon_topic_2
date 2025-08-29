@@ -1,0 +1,15 @@
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Pp]roject[Ss]ettings/
+obj/
+
+# data should not be synchronized via git
+[Dd]ata/
+
+*.obj
+*.vs
+*.vscode
+*.vscode/

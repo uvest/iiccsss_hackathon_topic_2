@@ -1,0 +1,6 @@
+trialID,trialType,speed,color,size
+0,train,0.3,white,0.15
+1,train,0.2,red,0.05
+2,test,0.5,blue,0.2
+3,test,0.3,green,0.05
+4,test,0.7,yellow,0.1

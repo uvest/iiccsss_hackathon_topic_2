@@ -1,0 +1,11 @@
+Unity has to use .NET framewrok
+! need android development for oculus, so in the unity editor you need the android and sdk 
+Oculus connection: 1) download Meta Quest Link 2) setup cable connection 3) use Link 4) in headset in Settings Launch link
+
+Unity setup for oculus: 
+Meta XR Core SDK for Unity asset store https://assetstore.unity.com/packages/tools/integration/meta-xr-core-sdk-269169
+Unity VR development essentials and requirements: https://developers.meta.com/horizon/documentation/unity/unity-development-overview/
+Unity OpenXR plugin: https://developers.meta.com/horizon/documentation/unity/unity-xr-plugin/
+unity setup with OpenXR!! https://developers.meta.com/horizon/documentation/unity/unity-project-setup 
+unity proper project configuration: https://developers.meta.com/horizon/documentation/unity/unity-project-configuration/
+build configuration: https://developers.meta.com/horizon/documentation/unity/unity-build/
